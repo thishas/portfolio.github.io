@@ -603,9 +603,9 @@ html {scroll-padding-top:100px}
 <div class="min-h-screen flex flex-col overflow-x-hidden">
 <!-- TRANSPARENT FLOATING NAVIGATION WITH CENTRAL MONOGRAM EMBLEM -->
 <header class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-gradient-to-b from-[#05070c]/85 via-[#05070c]/45 to-transparent" id="main-header">
-<div class="max-w-6xl mx-auto px-5 md:px-8 h-24 flex items-center justify-center gap-4 lg:gap-7">
+<div class="max-w-7xl mx-auto px-5 md:px-8 h-24 flex items-center justify-center gap-3 xl:gap-6">
 <!-- Left Navigation Links (Ordered to Match Page Flow) -->
-<nav aria-label="Primary left navigation" class="hidden lg:flex items-center gap-4 xl:gap-6 flex-none justify-end">
+<nav aria-label="Primary left navigation" class="hidden xl:flex items-center gap-3 2xl:gap-6 flex-none justify-end">
 <a class="nav-link relative py-1 font-label text-xs font-bold uppercase tracking-[0.2em] text-white/90 hover:text-secondary hover:drop-shadow-[0_0_10px_rgba(0,216,240,0.65)] transition-all" data-nav-link="storyteller" href="#storyteller">
             THE STORYTELLER
             <span class="nav-indicator absolute bottom-0 inset-x-0 h-0.5 bg-secondary scale-x-0 transition-transform duration-300 origin-left shadow-[0_0_8px_#00D8F0]"></span>
@@ -628,7 +628,8 @@ html {scroll-padding-top:100px}
 </a>
 <!-- Right Navigation Links & Audio Control -->
 <div class="flex items-center gap-4 xl:gap-6 flex-none justify-start">
-<nav aria-label="Primary right navigation" class="hidden lg:flex items-center gap-4 xl:gap-6">
+<nav aria-label="Primary right navigation" class="hidden xl:flex items-center gap-3 2xl:gap-6">
+<a class="relative py-1 font-label text-xs font-bold uppercase tracking-[0.12em] text-white/90 hover:text-secondary transition-all" href="./journey/">AUTHOR’S JOURNEY</a>
 <a class="nav-link relative py-1 font-label text-xs font-bold uppercase tracking-[0.2em] text-white/90 hover:text-secondary hover:drop-shadow-[0_0_10px_rgba(0,216,240,0.65)] transition-all" data-nav-link="philosophy" href="#philosophy">LIFE &amp; CHOICES</a>
 <a class="nav-link relative py-1 font-label text-xs font-bold uppercase tracking-[0.2em] text-white/90 hover:text-secondary hover:drop-shadow-[0_0_10px_rgba(0,216,240,0.65)] transition-all" data-nav-link="journey" href="#journey">
               CONNECT
@@ -636,7 +637,7 @@ html {scroll-padding-top:100px}
 </a>
 </nav>
 <!-- Ambient Audio Toggle (Muted by Default) -->
-<button aria-controls="mobile-nav" aria-expanded="false" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/40 bg-surface/80 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary" id="mobile-menu-toggle" type="button"><span aria-hidden="true" class="material-symbols-outlined">menu</span></button><button aria-label="Toggle ambient soundtrack (currently muted)" aria-pressed="false" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md h-9 rounded-full border border-white/30 bg-surface/65 backdrop-blur-md text-on-surface transition-all duration-state-change ease-state-change hover:border-secondary hover:text-secondary hover:shadow-[0_0_16px_rgba(0,216,240,0.35)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" id="sound-toggle-btn" type="button">
+<button aria-controls="mobile-nav" aria-expanded="false" aria-label="Open navigation menu" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/40 bg-surface/80 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary" id="mobile-menu-toggle" type="button"><span aria-hidden="true" class="material-symbols-outlined">menu</span></button><button aria-label="Toggle ambient soundtrack (currently muted)" aria-pressed="false" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md h-9 rounded-full border border-white/30 bg-surface/65 backdrop-blur-md text-on-surface transition-all duration-state-change ease-state-change hover:border-secondary hover:text-secondary hover:shadow-[0_0_16px_rgba(0,216,240,0.35)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" id="sound-toggle-btn" type="button">
 <span aria-hidden="true" class="material-symbols-outlined text-title-md" id="sound-icon">volume_off</span>
 <span aria-hidden="true" class="hidden xl:inline-flex items-end gap-[2px] h-3 mx-0.5">
 <span class="eq-bar eq-bar-1"></span>
@@ -647,7 +648,7 @@ html {scroll-padding-top:100px}
 </button>
 </div>
 </div>
-<nav aria-label="Mobile navigation" class="lg:hidden bg-[#0A1228]/95 backdrop-blur-md border-t border-white/20 px-6 py-5" hidden="" id="mobile-nav"><div class="flex flex-col gap-4 text-sm uppercase tracking-widest font-bold"><a href="#storyteller">Meet Thisha</a><a href="#portal">Imagination Portal</a><a href="#erasure">ERASURE 9:33</a><a href="#philosophy">Life &amp; Choices</a><a href="#journey">Connect</a></div></nav></header>
+<nav aria-label="Mobile navigation" class="xl:hidden bg-[#0A1228]/95 backdrop-blur-md border-t border-white/20 px-6 py-5" hidden="" id="mobile-nav"><div class="flex flex-col gap-4 text-sm uppercase tracking-widest font-bold"><a href="#storyteller">Meet Thisha</a><a href="#portal">Imagination Portal</a><a href="#erasure">ERASURE 9:33</a><a href="#philosophy">Life &amp; Choices</a><a href="./journey/">Author’s Journey</a><a href="#journey">Connect</a></div></nav></header>
 <main class="flex-1">
 <!-- =====================================================================
            SECTION 1: AUTHOR & STORYTELLER FULL-BLEED 100VH HERO (Pronounced Motion)
@@ -746,6 +747,7 @@ html {scroll-padding-top:100px}
 <span data-design-text-token="label-lg">Jump to Erasure 9:33</span>
 <span aria-hidden="true" class="material-symbols-outlined text-title-md transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span>
 </a>
+<a class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md min-h-[48px] rounded-full font-label text-label-lg font-bold no-underline text-center border-2 border-primary text-[#9B0058] hover:bg-primary hover:text-on-primary transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="./journey/">The Author’s Journey <span aria-hidden="true" class="material-symbols-outlined text-title-md">arrow_forward</span></a>
 </div>
 </div>
 </div>
